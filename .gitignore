@@ -70,3 +70,41 @@ reports/*manifest*.json
 
 # Keep directory placeholders
 !.gitkeep
+
+# HelmetCompliance FullStack V1
+backend/.venv/
+backend/**/__pycache__/
+backend/**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+*.local
+*.pt
+*.onnx
+*.pth
+*.engine
+*.safetensors
+uploads/
+outputs/
+reports/**/*predictions*.csv
+reports/**/*predictions*.parquet
+reports/**/*split_manifest*.json
+reports/**/*frozen_split*.csv
+
+# GPU runtime protection
+backend/.venv/
+frontend/node_modules/
+frontend/dist/
+**/__pycache__/
+**/.pytest_cache/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+*.log
