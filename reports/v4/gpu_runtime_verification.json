@@ -1,0 +1,21 @@
+{
+  "checkpoint": "models\\v4\\champion_best.pt",
+  "sha256": "09e688d25d9ff7ac85ba85e4f5b06a71b59246cf1cee5779f0463c282b07560f",
+  "torch": "2.10.0+cu126",
+  "cuda_runtime": "12.6",
+  "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "model_device": "cuda:0",
+  "classes": {
+    "0": "helmet",
+    "1": "no_helmet"
+  },
+  "image_size": 640,
+  "synthetic_input": true,
+  "iterations": 5,
+  "mean_predict_ms": 31.20469999994384,
+  "median_predict_ms": 17.08879999932833,
+  "peak_gpu_memory_mib": 75.65185546875,
+  "runtime_smoke_test": "PASS",
+  "accuracy_verified_by_this_test": false,
+  "backend_gpu_verified_by_this_test": false
+}
