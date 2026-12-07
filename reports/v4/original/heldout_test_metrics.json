@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "checkpoint": "/kaggle/working/helmet_day51_v4/runs/baseline_yolo11n/weights/best.pt",
+  "precision": 0.8765790630804653,
+  "recall": 0.8218079040364932,
+  "map50": 0.8875509878653116,
+  "map50_95": 0.5803710199258822,
+  "ap50_95_per_class": [
+    0.5762783853434427,
+    0.5844636545083216
+  ],
+  "note": "Original source-provided test split; exact and filename-family cross-split collisions quarantined; near duplicate and scene leakage not excluded; prior preview exposure possible, not independently blind."
+}

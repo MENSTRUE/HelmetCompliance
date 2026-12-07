@@ -1,0 +1,116 @@
+{
+  "day-51-helmet/Motorcycle Riders.v1-v1.yolov8__unzipped": {
+    "images": {
+      "val": 175,
+      "train": 2193,
+      "test": 100
+    },
+    "classes": [
+      "Full-Faced-Helmet",
+      "Half-Faced-Helmet",
+      "Invalid-Helmet",
+      "Motorcycle-Rider",
+      "Not-Wearing-Helmet"
+    ],
+    "yaml_versions": [
+      {
+        "yaml": "data.yaml",
+        "names": [
+          "Full-Faced-Helmet",
+          "Half-Faced-Helmet",
+          "Invalid-Helmet",
+          "Motorcycle-Rider",
+          "Not-Wearing-Helmet"
+        ]
+      }
+    ]
+  },
+  "day-51-helmet/d_17453e5c60ac577a97": {
+    "images": {
+      "val": 36,
+      "train": 381,
+      "test": 18
+    },
+    "classes": [
+      "Full-Faced",
+      "Half-Faced",
+      "Invalid",
+      "Rider",
+      "not-wearing-helmet"
+    ],
+    "yaml_versions": [
+      {
+        "yaml": "data.yaml",
+        "names": [
+          "Full-Faced",
+          "Half-Faced",
+          "Invalid",
+          "Rider",
+          "not-wearing-helmet"
+        ]
+      }
+    ]
+  },
+  "day-51-helmet/d_1926990307db6d3173": {
+    "images": {
+      "val": 309,
+      "train": 1070,
+      "test": 154
+    },
+    "classes": [
+      "With Helmet",
+      "Without Helmet",
+      "licence"
+    ],
+    "yaml_versions": [
+      {
+        "yaml": "data.yaml",
+        "names": [
+          "With Helmet",
+          "Without Helmet",
+          "licence"
+        ]
+      },
+      {
+        "yaml": "data__duplicate_2.yaml",
+        "names": [
+          "With Helmet",
+          "Without Helmet",
+          "licence"
+        ]
+      },
+      {
+        "yaml": "data__duplicate_3.yaml",
+        "names": [
+          "With Helmet",
+          "Without Helmet",
+          "licence"
+        ]
+      }
+    ]
+  },
+  "day-51-helmet/d_59781e076d6c69cafa": {
+    "images": {
+      "val": 1690,
+      "train": 17742,
+      "test": 855
+    },
+    "classes": [
+      "bike",
+      "helmet",
+      "no-helmet",
+      "number-plate"
+    ],
+    "yaml_versions": [
+      {
+        "yaml": "data.yaml",
+        "names": [
+          "bike",
+          "helmet",
+          "no-helmet",
+          "number-plate"
+        ]
+      }
+    ]
+  }
+}

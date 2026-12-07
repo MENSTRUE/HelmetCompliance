@@ -1,0 +1,43 @@
+{
+  "project": "HelmetCompliance",
+  "version": "V4",
+  "archive_crc": "PASS",
+  "notebook_json": "PASS",
+  "notebook_contains_outputs": true,
+  "notebook_error_outputs": 0,
+  "original_manifest_checks": {
+    "PASS": 64
+  },
+  "imported_artifact_entries": 68,
+  "imported_bytes": 86273529,
+  "artifact_types": {
+    "executed_notebook": 1,
+    "research_report": 14,
+    "plot": 23,
+    "example": 26,
+    "model": 2,
+    "serving_checkpoint_candidate": 1,
+    "onnx_candidate": 1
+  },
+  "skipped_files": 0,
+  "filename_collisions": 0,
+  "canonical_models": {
+    "pytorch": {
+      "path": "models/v4/champion_best.pt",
+      "sha256": "09e688d25d9ff7ac85ba85e4f5b06a71b59246cf1cee5779f0463c282b07560f",
+      "selection": "unique eligible best checkpoint",
+      "runtime_verified": false
+    },
+    "onnx": {
+      "path": "models/v4/champion.onnx",
+      "sha256": "450400e774961a24e71f56a55f4c45f67e3308d2e769d3e1e4fb0f6765c9baa6",
+      "runtime_verified": false,
+      "pytorch_parity_verified": false
+    }
+  },
+  "original_downloads_preserved": true,
+  "dataset_retraining_performed": false,
+  "local_model_inference_verified": false,
+  "backend_implemented": false,
+  "frontend_implemented": false
+}

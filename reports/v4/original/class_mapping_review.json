@@ -1,0 +1,72 @@
+{
+  "day-51-helmet/Motorcycle Riders.v1-v1.yolov8__unzipped": {
+    "source_classes": [
+      "Full-Faced-Helmet",
+      "Half-Faced-Helmet",
+      "Invalid-Helmet",
+      "Motorcycle-Rider",
+      "Not-Wearing-Helmet"
+    ],
+    "proposed_mapping": {
+      "0": 0,
+      "1": 0,
+      "4": 1
+    },
+    "status": "NOT_APPROVED",
+    "unmapped_class_ids": [
+      2,
+      3
+    ]
+  },
+  "day-51-helmet/d_17453e5c60ac577a97": {
+    "source_classes": [
+      "Full-Faced",
+      "Half-Faced",
+      "Invalid",
+      "Rider",
+      "not-wearing-helmet"
+    ],
+    "proposed_mapping": {
+      "0": 0,
+      "1": 0,
+      "4": 1
+    },
+    "status": "NOT_APPROVED",
+    "unmapped_class_ids": [
+      2,
+      3
+    ]
+  },
+  "day-51-helmet/d_1926990307db6d3173": {
+    "source_classes": [
+      "With Helmet",
+      "Without Helmet",
+      "licence"
+    ],
+    "proposed_mapping": {
+      "0": 0,
+      "1": 1
+    },
+    "status": "NOT_APPROVED",
+    "unmapped_class_ids": [
+      2
+    ]
+  },
+  "day-51-helmet/d_59781e076d6c69cafa": {
+    "source_classes": [
+      "bike",
+      "helmet",
+      "no-helmet",
+      "number-plate"
+    ],
+    "proposed_mapping": {
+      "1": 0,
+      "2": 1
+    },
+    "status": "SELECTED_EXPLORATORY",
+    "unmapped_class_ids": [
+      0,
+      3
+    ]
+  }
+}

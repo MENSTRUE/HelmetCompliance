@@ -1,0 +1,9 @@
+{
+  "run": "/kaggle/working/helmet_day51_v4/runs/baseline_yolo11n",
+  "checkpoint": "/kaggle/working/helmet_day51_v4/runs/baseline_yolo11n/weights/best.pt",
+  "dataset_yaml": "/kaggle/working/helmet_day51_v4/prepared/data.yaml",
+  "seed": 42,
+  "epochs": 50,
+  "imgsz": 640,
+  "batch": 16
+}

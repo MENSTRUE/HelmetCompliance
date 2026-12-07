@@ -1,0 +1,33 @@
+{
+  "sources": [
+    {
+      "name": "Helmet and Number Plate Detection for Motorbike Safety",
+      "version": 3,
+      "role": "V4 training source D",
+      "url": "https://universe.roboflow.com/helmet-and-number-plate-detection-project/helmet-and-number-plate-detection-for-motorbike-safety-iityz/dataset/3"
+    },
+    {
+      "name": "Helmet and No Helmet Rider Detection",
+      "version": 1,
+      "role": "Discovered, not pooled in V4",
+      "url": "https://universe.roboflow.com/heenas-workspace/helmet-and-no-helmet-rider-detection-a8ath/dataset/1"
+    },
+    {
+      "name": "Motorcycle Riders and Helmets",
+      "version": 15,
+      "role": "Discovered, not pooled in V4",
+      "url": "https://universe.roboflow.com/mapua-ljzew/motorcycle-riders-and-helmets/dataset/15"
+    },
+    {
+      "name": "Motorcycle Riders",
+      "version": 1,
+      "role": "Discovered, not pooled in V4",
+      "url": "https://universe.roboflow.com/object-detection-bf2ne/motorcycle-riders/dataset/1"
+    }
+  ],
+  "provenance_status": "URLs recorded from previous source discovery",
+  "external_url_verification": false,
+  "license_verification": false,
+  "annotation_semantics_human_verified": false,
+  "working_dataset": "https://www.kaggle.com/datasets/wafabila/day-51-dataset"
+}

@@ -1,0 +1,392 @@
+[
+  {
+    "path": "baseline_yolo11n_val_batch1_pred.jpg",
+    "bytes": 482015,
+    "compressed_bytes": 459757,
+    "crc32": "e01c6072"
+  },
+  {
+    "path": "baseline_yolo11n_val_batch1_labels.jpg",
+    "bytes": 470774,
+    "compressed_bytes": 447160,
+    "crc32": "1e3b31a2"
+  },
+  {
+    "path": "baseline_yolo11n_val_batch0_labels.jpg",
+    "bytes": 474283,
+    "compressed_bytes": 451607,
+    "crc32": "8603eb39"
+  },
+  {
+    "path": "source_1bc4fc5a9a.png",
+    "bytes": 4801966,
+    "compressed_bytes": 4765164,
+    "crc32": "4da2ecc7"
+  },
+  {
+    "path": "export_verification.json",
+    "bytes": 251,
+    "compressed_bytes": 186,
+    "crc32": "5d6a34ff"
+  },
+  {
+    "path": "heldout_test_metrics.json",
+    "bytes": 536,
+    "compressed_bytes": 359,
+    "crc32": "6d4caf35"
+  },
+  {
+    "path": "heldout_final_val_batch0_labels.jpg",
+    "bytes": 453380,
+    "compressed_bytes": 427571,
+    "crc32": "c000eece"
+  },
+  {
+    "path": "source_4fdbcc775e.png",
+    "bytes": 2502798,
+    "compressed_bytes": 2484020,
+    "crc32": "c9750f0f"
+  },
+  {
+    "path": "class_mapping_review.json",
+    "bytes": 1286,
+    "compressed_bytes": 398,
+    "crc32": "b1dbcdba"
+  },
+  {
+    "path": "validation_BoxPR_curve.png",
+    "bytes": 113934,
+    "compressed_bytes": 94836,
+    "crc32": "a13a0ff0"
+  },
+  {
+    "path": "validation_metrics.json",
+    "bytes": 229,
+    "compressed_bytes": 153,
+    "crc32": "769284c5"
+  },
+  {
+    "path": "baseline_yolo11n_val_batch0_pred.jpg",
+    "bytes": 484765,
+    "compressed_bytes": 462882,
+    "crc32": "326732f0"
+  },
+  {
+    "path": "rejected_examples.json",
+    "bytes": 108994,
+    "compressed_bytes": 14501,
+    "crc32": "c1bf6f7a"
+  },
+  {
+    "path": "baseline_yolo11n_confusion_matrix_normalized.png",
+    "bytes": 120246,
+    "compressed_bytes": 83848,
+    "crc32": "46ea1b48"
+  },
+  {
+    "path": "baseline_yolo11n_confusion_matrix.png",
+    "bytes": 127252,
+    "compressed_bytes": 88740,
+    "crc32": "61670772"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch2.jpg",
+    "bytes": 609964,
+    "compressed_bytes": 594113,
+    "crc32": "9f35db49"
+  },
+  {
+    "path": "split_manifest.json",
+    "bytes": 10069052,
+    "compressed_bytes": 1545831,
+    "crc32": "807f474b"
+  },
+  {
+    "path": "heldout_final_BoxF1_curve.png",
+    "bytes": 134142,
+    "compressed_bytes": 116024,
+    "crc32": "f7847f74"
+  },
+  {
+    "path": "data_quality_report.json",
+    "bytes": 51448,
+    "compressed_bytes": 6050,
+    "crc32": "6d64bd08"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch0.jpg",
+    "bytes": 612230,
+    "compressed_bytes": 602077,
+    "crc32": "34af3055"
+  },
+  {
+    "path": "validation_val_batch2_pred.jpg",
+    "bytes": 482924,
+    "compressed_bytes": 460811,
+    "crc32": "38f51c41"
+  },
+  {
+    "path": "baseline_yolo11n_val_batch2_pred.jpg",
+    "bytes": 482789,
+    "compressed_bytes": 460930,
+    "crc32": "8b08b1d4"
+  },
+  {
+    "path": "heldout_final_confusion_matrix.png",
+    "bytes": 122334,
+    "compressed_bytes": 83822,
+    "crc32": "9d315e8e"
+  },
+  {
+    "path": "baseline_yolo11n_results.csv",
+    "bytes": 6458,
+    "compressed_bytes": 2709,
+    "crc32": "799c786c"
+  },
+  {
+    "path": "validation_BoxR_curve.png",
+    "bytes": 139986,
+    "compressed_bytes": 121201,
+    "crc32": "618eeebb"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch33161.jpg",
+    "bytes": 540356,
+    "compressed_bytes": 505615,
+    "crc32": "ec914e49"
+  },
+  {
+    "path": "heldout_final_confusion_matrix_normalized.png",
+    "bytes": 120111,
+    "compressed_bytes": 83674,
+    "crc32": "f385279b"
+  },
+  {
+    "path": "selected_run.json",
+    "bytes": 290,
+    "compressed_bytes": 153,
+    "crc32": "29a86389"
+  },
+  {
+    "path": "validation_confusion_matrix_normalized.png",
+    "bytes": 120246,
+    "compressed_bytes": 83848,
+    "crc32": "46ea1b48"
+  },
+  {
+    "path": "baseline_yolo11n_results.png",
+    "bytes": 264557,
+    "compressed_bytes": 239721,
+    "crc32": "b51e012c"
+  },
+  {
+    "path": "sampled_exif_warnings.json",
+    "bytes": 2,
+    "compressed_bytes": 4,
+    "crc32": "0d4cbb29"
+  },
+  {
+    "path": "validation_BoxF1_curve.png",
+    "bytes": 136434,
+    "compressed_bytes": 117746,
+    "crc32": "8c59db86"
+  },
+  {
+    "path": "heldout_final_val_batch1_labels.jpg",
+    "bytes": 512474,
+    "compressed_bytes": 490071,
+    "crc32": "5f35309d"
+  },
+  {
+    "path": "heldout_final_BoxP_curve.png",
+    "bytes": 118109,
+    "compressed_bytes": 99338,
+    "crc32": "c903c28d"
+  },
+  {
+    "path": "validation_val_batch1_labels.jpg",
+    "bytes": 492117,
+    "compressed_bytes": 468580,
+    "crc32": "a85fb8ab"
+  },
+  {
+    "path": "best.pt",
+    "bytes": 5492890,
+    "compressed_bytes": 4965276,
+    "crc32": "2a388cbb"
+  },
+  {
+    "path": "baseline_yolo11n_labels.jpg",
+    "bytes": 157713,
+    "compressed_bytes": 101113,
+    "crc32": "316c3c19"
+  },
+  {
+    "path": "baseline_yolo11n_BoxF1_curve.png",
+    "bytes": 132947,
+    "compressed_bytes": 115384,
+    "crc32": "a802116c"
+  },
+  {
+    "path": "baseline_yolo11n_BoxP_curve.png",
+    "bytes": 112485,
+    "compressed_bytes": 92790,
+    "crc32": "c6699f23"
+  },
+  {
+    "path": "heldout_final_BoxPR_curve.png",
+    "bytes": 108508,
+    "compressed_bytes": 88416,
+    "crc32": "545dcde8"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch1.jpg",
+    "bytes": 637344,
+    "compressed_bytes": 619033,
+    "crc32": "d279837c"
+  },
+  {
+    "path": "baseline_yolo11n_BoxR_curve.png",
+    "bytes": 137976,
+    "compressed_bytes": 120017,
+    "crc32": "4512fdad"
+  },
+  {
+    "path": "heldout_final_val_batch0_pred.jpg",
+    "bytes": 469173,
+    "compressed_bytes": 444261,
+    "crc32": "af28eaef"
+  },
+  {
+    "path": "heldout_final_val_batch1_pred.jpg",
+    "bytes": 527770,
+    "compressed_bytes": 505976,
+    "crc32": "6a0c8e2f"
+  },
+  {
+    "path": "baseline_yolo11n_val_batch2_labels.jpg",
+    "bytes": 471236,
+    "compressed_bytes": 448248,
+    "crc32": "cba1f819"
+  },
+  {
+    "path": "validation_val_batch0_labels.jpg",
+    "bytes": 474283,
+    "compressed_bytes": 451607,
+    "crc32": "8603eb39"
+  },
+  {
+    "path": "environment.json",
+    "bytes": 242,
+    "compressed_bytes": 180,
+    "crc32": "cefdc1a6"
+  },
+  {
+    "path": "validation_val_batch0_pred.jpg",
+    "bytes": 484343,
+    "compressed_bytes": 461746,
+    "crc32": "ff2ab176"
+  },
+  {
+    "path": "source_audit.json",
+    "bytes": 2149,
+    "compressed_bytes": 512,
+    "crc32": "8b30813d"
+  },
+  {
+    "path": "validation_val_batch2_labels.jpg",
+    "bytes": 470774,
+    "compressed_bytes": 447160,
+    "crc32": "1e3b31a2"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch33162.jpg",
+    "bytes": 457183,
+    "compressed_bytes": 409263,
+    "crc32": "a4ff6bc7"
+  },
+  {
+    "path": "baseline_yolo11n_BoxPR_curve.png",
+    "bytes": 110881,
+    "compressed_bytes": 91809,
+    "crc32": "0d2a102e"
+  },
+  {
+    "path": "validation_BoxP_curve.png",
+    "bytes": 112148,
+    "compressed_bytes": 92669,
+    "crc32": "64093139"
+  },
+  {
+    "path": "baseline_yolo11n_train_batch33160.jpg",
+    "bytes": 534812,
+    "compressed_bytes": 505135,
+    "crc32": "6bc8c64a"
+  },
+  {
+    "path": "validation_confusion_matrix.png",
+    "bytes": 125718,
+    "compressed_bytes": 87244,
+    "crc32": "ef633677"
+  },
+  {
+    "path": "heldout_final_val_batch2_pred.jpg",
+    "bytes": 509227,
+    "compressed_bytes": 488588,
+    "crc32": "1970e237"
+  },
+  {
+    "path": "source_5417cc496d.png",
+    "bytes": 3143215,
+    "compressed_bytes": 3140134,
+    "crc32": "84352651"
+  },
+  {
+    "path": "best.onnx",
+    "bytes": 10624999,
+    "compressed_bytes": 9285005,
+    "crc32": "a204faab"
+  },
+  {
+    "path": "prepared_sample_boxes.png",
+    "bytes": 3099566,
+    "compressed_bytes": 3089736,
+    "crc32": "cc0d65f1"
+  },
+  {
+    "path": "validation_val_batch1_pred.jpg",
+    "bytes": 505306,
+    "compressed_bytes": 482320,
+    "crc32": "0218f856"
+  },
+  {
+    "path": "source_774ec1d7b2.png",
+    "bytes": 1921321,
+    "compressed_bytes": 1912997,
+    "crc32": "7157d92e"
+  },
+  {
+    "path": "heldout_final_val_batch2_labels.jpg",
+    "bytes": 494756,
+    "compressed_bytes": 473455,
+    "crc32": "32f66142"
+  },
+  {
+    "path": "baseline_yolo11n_args.yaml",
+    "bytes": 1772,
+    "compressed_bytes": 869,
+    "crc32": "da388abb"
+  },
+  {
+    "path": "heldout_final_BoxR_curve.png",
+    "bytes": 133125,
+    "compressed_bytes": 115125,
+    "crc32": "a46b7d3e"
+  },
+  {
+    "path": "artifact_manifest.json",
+    "bytes": 9984,
+    "compressed_bytes": 3510,
+    "crc32": "3a71fdf1"
+  }
+]

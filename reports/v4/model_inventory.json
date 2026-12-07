@@ -1,0 +1,16 @@
+[
+  {
+    "name": "best.onnx",
+    "original_path": "best.onnx",
+    "local_path": "models/v4/original/best.onnx",
+    "bytes": 10624999,
+    "sha256": "450400e774961a24e71f56a55f4c45f67e3308d2e769d3e1e4fb0f6765c9baa6"
+  },
+  {
+    "name": "best.pt",
+    "original_path": "best.pt",
+    "local_path": "models/v4/original/best.pt",
+    "bytes": 5492890,
+    "sha256": "09e688d25d9ff7ac85ba85e4f5b06a71b59246cf1cee5779f0463c282b07560f"
+  }
+]

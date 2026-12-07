@@ -1,0 +1,6 @@
+{
+  "checkpoint": "/kaggle/working/helmet_day51_v4/runs/baseline_yolo11n/weights/best.pt",
+  "checkpoint_sha256": "09e688d25d9ff7ac85ba85e4f5b06a71b59246cf1cee5779f0463c282b07560f",
+  "onnx_export_verified": true,
+  "onnx_inference_smoke_test": true
+}

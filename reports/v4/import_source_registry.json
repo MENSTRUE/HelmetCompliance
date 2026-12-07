@@ -1,0 +1,19 @@
+{
+  "project": "HelmetCompliance",
+  "day": 51,
+  "version": "V4",
+  "imported_at": "2026-12-07T12:27:11.654107+00:00",
+  "archive": {
+    "name": "Day51_HelmetCompliance_V4_Research_Artifacts.zip",
+    "bytes": 44911830,
+    "sha256": "007dfdc16f301ecde09787df2284d543ff9bc915a6497771c7df4c93dfab4a53"
+  },
+  "notebook": {
+    "name": "helmetcompliance.ipynb",
+    "bytes": 13533062,
+    "sha256": "69c93dac2204b0a702d66aaa3ec4ebba4e12daa730b916dde01efddd273b4304"
+  },
+  "kaggle_notebook": "https://www.kaggle.com/code/wafabila/helmetcompliance",
+  "kaggle_dataset": "https://www.kaggle.com/datasets/wafabila/day-51-dataset",
+  "github": "https://github.com/MENSTRUE/HelmetCompliance"
+}
