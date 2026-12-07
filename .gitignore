@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kaggle.json
+credentials.json
+
+# Node.js
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw data and local research archives
+datasets/
+data/
+downloads/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tar.xz
+
+# Model binaries: distribute separately after verification
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.joblib
+*.pkl
+
+# Local training and inference outputs
+runs/
+outputs/
+uploads/
+*.log
+*.tmp
+
+# Potentially sensitive or large sample-level reports
+reports/*predictions*.csv
+reports/*predictions*.parquet
+reports/*manifest*.parquet
+reports/*manifest*.json
+!reports/artifact_manifest.json
+
+# Keep directory placeholders
+!.gitkeep
