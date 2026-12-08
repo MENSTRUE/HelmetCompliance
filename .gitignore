@@ -96,3 +96,22 @@ frontend/dist/
 !.env.example
 *.tsbuildinfo
 *.log
+
+# 100-DAYS-UNIVERSAL-MODEL-POLICY
+# Keep trained models and inference artifacts trackable.
+!models/
+!models/**
+!**/*.pt
+!**/*.pth
+!**/*.onnx
+!**/*.h5
+!**/*.hdf5
+!**/*.keras
+!**/*.safetensors
+!**/*.tflite
+!**/*.pb
+!**/*.ckpt
+!**/*.engine
+!**/*.mlmodel
+!**/*.joblib
+!**/*.pkl
