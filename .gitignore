@@ -45,15 +45,6 @@ downloads/
 *.tar.gz
 *.tar.xz
 
-# Model binaries: distribute separately after verification
-*.pt
-*.pth
-*.onnx
-*.engine
-*.safetensors
-*.joblib
-*.pkl
-
 # Local training and inference outputs
 runs/
 outputs/
