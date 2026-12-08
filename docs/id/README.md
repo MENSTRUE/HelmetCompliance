@@ -1,31 +1,12 @@
-# Dokumentasi HelmetCompliance
+# Dokumentasi Bahasa Indonesia — HelmetCompliance
 
-Day 51 dari 100 Days of Projects.
+Dokumentasi lengkap proyek (Day 51 / 100 Days of Projects). Audit: 2026-12-08, `main` @ `7b19630`. Mulai dari [README utama](../../README.md), lalu:
 
-## Ruang Lingkup
+1. [dataset_provenance.md](dataset_provenance.md) dan [dataset_card.md](dataset_card.md)
+2. [methodology.md](methodology.md) → [experiments.md](experiments.md) → [evaluation.md](evaluation.md)
+3. [model_card.md](model_card.md)
+4. [architecture.md](architecture.md) → [deployment.md](deployment.md) → [troubleshooting.md](troubleshooting.md)
+5. [reproducibility.md](reproducibility.md) → [pemulihan_dan_backup.md](pemulihan_dan_backup.md)
+6. [limitations.md](limitations.md) → [quality_gate.md](quality_gate.md) → [audit_klaim.md](audit_klaim.md)
 
-Prototipe penelitian deteksi objek helmet dan no_helmet
-menggunakan YOLO11n V4.
-
-Model bukan sistem penegakan hukum lalu lintas yang
-telah diverifikasi.
-
-## Status
-
-Eksperimen Kaggle V4 telah selesai.
-Artefak asli menunggu impor dan verifikasi lokal.
-Backend dan frontend belum diimplementasikan.
-
-Dokumentasi detail akan dikembangkan setelah
-pemeriksaan model dan laporan eksperimen.
-
-## Sumber
-
-- https://www.kaggle.com/datasets/wafabila/day-51-dataset
-- https://www.kaggle.com/code/wafabila/helmetcompliance
-- https://github.com/MENSTRUE/HelmetCompliance
-
-URL sumber dataset asli, versi dan lisensi akan
-dicatat berdasarkan metadata yang terverifikasi.
-
-[Lihat dokumentasi English](../en/README.md)
+Konvensi status: **Terverifikasi** (ada bukti berkas/uji), **Parsial**, **Belum diverifikasi** / **Belum dievaluasi**, **Direncanakan**. Angka hanya berasal dari artefak di `reports/v4/original/`.
